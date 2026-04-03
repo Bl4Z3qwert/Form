@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h2>Typeof checker</h2>
+        <input type="number" id="value" placeholder="Enter something">
+        <button onclick="checkType()">Click me</button>
+        <p id="result"></p>
+    </div>
+
+    <script>
+
+        function checkType(){
+            let value=document.getElementById('value').value
+            document.getElementById('result').innerHTML= "This is typeof operators is "
+            + typeof value
+        }
+    </script>
+
+</body>
+</html>

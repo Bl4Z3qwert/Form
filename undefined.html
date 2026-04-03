@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="undefined.css">
+</head>
+<body>
+    <input placeholder="Enter name..." id="name">
+    <input placeholder="Enter age..." id="age">
+    <input placeholder="Enter email..." id="email">
+    <input placeholder="Enter number..." id="number">
+    <button onclick="StudentId()">Enter</button>
+    
+    <div id="p"></div>
+    <div id="a"></div>
+    <div id="e"></div>
+    <div id="n"></div>
+    <p id="result"></p>
+
+    <script>
+        function StudentId(){
+            const name = document.getElementById('name').value
+            const age = document.getElementById('age').value
+            const email = document.getElementById('email').value
+            const number = document.getElementById('number').value
+
+            const p = document.getElementById('p')
+            const a = document.getElementById('a')
+            const e = document.getElementById('e')
+            const n = document.getElementById('n')
+
+            if(name === ""){
+                p.innerHTML = `<p>Name is blank</p>`
+            }
+            else{
+                p.innerHTML = `<p>Name is ${name}</p>`
+            }            
+
+            if(age === ""){
+                a.innerHTML = `<p>Age is blank</p>`
+            }
+            else{
+                a.innerHTML = `<p>Age is ${age}</p>`
+            }            
+
+            if(email === ""){
+                e.innerHTML = `<p>Null</p>`
+            }
+            else{
+                e.innerHTML = `<p>Email : ${email}</p>`
+            }
+
+            if(number === ""){
+                n.innerHTML = `<p>Invalid</p>`
+            }
+            else{
+                n.innerHTML = `<p>Ph.Number : ${number}</p>`
+            }
+        }
+    </script>
+</body>
+</html>
